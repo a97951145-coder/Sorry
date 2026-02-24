@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+</head>
+
+<body>
+  
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>I'm Sorry Ashlesha</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffd6e8, #fff1f7);
+    overflow-x: hidden;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    max-width: 420px;
+    width: 100%;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    animation: slideUp 1.2s ease;
+    position: relative;
+}
+
+@keyframes slideUp {
+    from { transform: translateY(80px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+h1 {
+    text-align: center;
+    color: #ff4f8b;
+    margin-bottom: 10px;
+}
+
+.heart {
+    text-align: center;
+    font-size: 40px;
+    animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+.letter {
+    color: #444;
+    line-height: 1.7;
+    font-size: 15px;
+    margin-top: 15px;
+}
+
+.name {
+    font-weight: bold;
+    color: #ff4f8b;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #777;
+}
+
+.floating {
+    position: absolute;
+    font-size: 24px;
+    animation: float 6s infinite ease-in-out;
+    opacity: 0.6;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}
+
+.f1 { top: -10px; left: -10px; }
+.f2 { top: -15px; right: -10px; animation-delay: 1s; }
+.f3 { bottom: -15px; left: 20px; animation-delay: 2s; }
+.f4 { bottom: -20px; right: 30px; animation-delay: 3s; }
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background: #ff4f8b;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e63a73;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+        <div class="floating f1">🌸</div>
+        <div class="floating f2">💌</div>
+        <div class="floating f3">✨</div>
+        <div class="floating f4">🦋</div>
+
+        <h1>I'm Really Sorry</h1>
+        <div class="heart">❤️</div>
+
+        <div class="letter">
+            Dear <span class="name">Ashlesha</span>,<br><br>
+
+            I know I made a mistake, and I won’t try to justify it.  
+            I just want you to know that hurting you was never my intention.  
+            Sometimes words come out wrong, actions get misunderstood,  
+            but the regret that stays behind is very real.<br><br>
+
+            I genuinely value you, your feelings, and your presence.  
+            If I could take back the moment that caused pain, I would—without a second thought.  
+            All I’m asking for is a chance to make things right, slowly and honestly.<br><br>
+
+            No pressure. No expectations.  
+            Just a sincere apology from my heart to yours.<br><br>
+
+            — Someone who truly feels sorry 🌷
+        </div>
+
+        <button onclick="showMessage()">Tap if you forgive me 🤍</button>
+
+        <div class="footer" id="msg"></div>
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("msg").innerHTML =
+    "Thank you for reading this. Your kindness means more than you know 💖";
+}
+</script>
+
+</body>
+</html>
